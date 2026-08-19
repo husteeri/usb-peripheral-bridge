@@ -17,9 +17,9 @@
 */
 
 
-uint8_t usbRxMemory[128];
+uint8_t usbRxMemory[MAX_PAYLOAD_SIZE+11];
 
-uint8_t usbTxMemory[128];
+uint8_t usbTxMemory[MAX_PAYLOAD_SIZE+11];
 
 
 
