@@ -46,7 +46,7 @@ Example python programs can be found in my other repository: https://github.com/
 | Packet parser     |
 | Command dispatcher|
 | Ring buffers      |
-+----+---+---+-------+
++----+---+---+------+
      |   |   |
      |   |   +-------------------------------------+
      |   +-------------------+                     |
