@@ -46,13 +46,14 @@ This model keeps the implementation deterministic and is particularly suitable f
 | Packet parser     |
 | Command dispatcher|
 | Ring buffers      |
-+----+------+-------+
-     |      |
-     |      +----------------+
-     |                       |
-   I²C                     SPI
-     |                       |
-     +----------+------------+
++----+---+---+-------+
+     |   |   |
+     |   |   +-------------------------------------+
+     |   +-------------------+                     |
+     |                       |                     |
+   I²C                     SPI                   Serial
+     |                       |                     |
+     +----------+------------+---------------------+
                 |
           Peripheral device
 ```
