@@ -51,7 +51,7 @@ Example python programs can be found in my other repository: https://github.com/
      |   |   +-------------------------------------+
      |   +-------------------+                     |
      |                       |                     |
-   I²C                     SPI                   Serial
+    I²C                     SPI                  Serial
      |                       |                     |
      +----------+------------+---------------------+
                 |
