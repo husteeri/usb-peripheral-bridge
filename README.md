@@ -485,8 +485,8 @@ This is useful for request/response protocols where the external device receives
 | STATUS_CRC_ERROR | `0x02` | CRC validation failed |
 | STATUS_BAD_LENGTH | `0x03` | Invalid packet/command length |
 | STATUS_UNKNOWN_COMMAND | `0x04` | Unsupported command |
-| STATUS_I2C_ERROR | `0x05` | I²C error |
-| STATUS_I2C_TIMEOUT | `0x06` | I²C timeout |
+| STATUS_DEVICE_ERROR | `0x05` | I²C error |
+| STATUS_DEVICE_TIMEOUT | `0x06` | I²C timeout |
 
 ---
 
