@@ -24,7 +24,7 @@ The protocol is designed around a simple transaction model:
 
 A new command is not started until the previous transaction has completed and its response has been generated.
 
-This model keeps the implementation deterministic and is particularly suitable for the limited RAM and processing resources of the ATmega328P.
+Example python programs can be found in my other repository: https://github.com/husteeri/python-usb-examples
 
 ---
 
