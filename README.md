@@ -350,7 +350,7 @@ The SPI transaction is executed atomically from the bridge perspective: the PC s
 # 14. Serial Interface
 
 | Signal | ATmega328P | Arduino UNO | Arduino MEGA |
-|---|---:|---:|
+|---|---:|---:|---:|
 | TX | PD2 | D2 | D18 |
 | RX | PD3 | D3 | D19 |
 
