@@ -362,6 +362,21 @@ The Arduino UNO's only hardware UART is connected to the USB interface. Because 
 
 # 15. I²C Commands
 
+## 15.1 I²C Set clock
+
+`CMD_SET_CLOCK`
+
+Request payload:
+
+```text
+byte 0-3: Desired bitrate in uint32_t format, directly used by Wire.setClock()
+```
+
+The Arduino performs the corresponding `Wire` libraty function.
+
+The response contains the resulting status code.
+
+
 ## 15.1 I²C Write
 
 `CMD_I2C_WRITE`
@@ -421,6 +436,14 @@ This is useful for register-based devices such as EEPROMs and sensors.
 `CMD_SCAN`
 
 The Arduino tests I²C addresses from 1 through 126. Each responding address is placed into the response payload.
+
+
+## 15.1 I²C Reset bus
+
+`CMD_RESET_BUS`
+
+Not implemented yet. Its function is to bring the internal state machine to the default state in case a transaction got stuck.
+
 
 ---
 
