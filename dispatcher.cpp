@@ -755,7 +755,7 @@ void CommandDispatcher::cmdScan(
 )
 {
 
-    uint8_t devices[32];
+    
 
     uint8_t count=0;
 
@@ -779,7 +779,7 @@ void CommandDispatcher::cmdScan(
 
             if(count < 32)
             {
-                devices[count++] =
+                buffer[count++] =
                     address;
             }
 
@@ -794,7 +794,7 @@ void CommandDispatcher::cmdScan(
         CMD_SCAN,
         FLAG_RESPONSE,
         request.header.sequence,
-        devices,
+        buffer,
         count
     );
 
