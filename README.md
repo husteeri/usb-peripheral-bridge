@@ -142,6 +142,19 @@ A device should reject or otherwise report packets using an unsupported protocol
 
 # 6. Commands
 
+The command numbering scheme separates the major functional areas:
+
+```text
+0x01 - 0x0F    General
+0x10 - 0x1F    Configuration / bus management
+0x20 - 0x2F    I²C
+0x50 - 0x5F    SPI
+0x70 - 0x7F    Serial
+```
+
+This leaves unused ranges available for future protocol extensions.
+
+
 ## 6.1 General commands
 
 | Command | Value | Description |
@@ -712,9 +725,9 @@ The protocol intentionally avoids unnecessary complexity such as multiple simult
 
 # 26. Future Extensions
 
-The command ranges leave room for future additions.
+Support for cheap blue chip modules.
 
-Potential extensions include:
+The command ranges leave room for future additions. Potential extensions include:
 
 - additional SPI chip-select handling,
 - additional serial interfaces on other Arduino platforms,
@@ -724,16 +737,4 @@ Potential extensions include:
 - larger transfer sizes on MCUs with more RAM,
 - support for hardware UARTs,
 - additional peripheral buses.
-
-The command numbering scheme separates the major functional areas:
-
-```text
-0x01 - 0x0F    General
-0x10 - 0x1F    Configuration / bus management
-0x20 - 0x2F    I²C
-0x50 - 0x5F    SPI
-0x70 - 0x7F    Serial
-```
-
-This leaves unused ranges available for future protocol extensions.
 
