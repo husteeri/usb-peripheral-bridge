@@ -725,7 +725,7 @@ The protocol intentionally avoids unnecessary complexity such as multiple simult
 
 # 26. Future Extensions
 
-Support for cheap blue chip modules.
+Support for STM32 Blue Pill modules.
 
 The command ranges leave room for future additions. Potential extensions include:
 
